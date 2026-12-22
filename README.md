@@ -1,23 +1,14 @@
-# THIS FORK IS IN DEVELOPEMENT RIGHT NOW
 # Fake Captcha
 Realistic reCAPTCHA lookalike widget for any web project
+This is a fork and it`s goal is to put everything into one line
 ## Demo
-https://75a.github.io/fake-captcha/
+neleloner.github.io/mini-fake-captcha-widget/index.html
 
 <img src="https://raw.githubusercontent.com/m-brz/fake-captcha/main/gif-demo.gif" alt="Fake captcha demo">
 
 ## Installation/Usage
-1. Copy the `images` and `src` directories to your project
-2. Put the following inside the `<head>` tag:
-```
-<link href="src/fakerecaptcha.css" rel="stylesheet">
-<script defer src="src/fakerecaptcha.js"></script>
-```
-3. At the location where you'd like the fake captcha to be, put the HTML code from [fakecaptcha.html](https://github.com/m-brz/fake-captcha/blob/main/fakecaptcha.html)
-## Customization
-### Verifying window
-Contents of the verifying window is to be set inside the `<main>` tag
-### Verification process
-Clicking at the "Verify" button triggers the `verifyCaptcha()` function in the [src/fakerecaptcha.js](https://github.com/m-brz/fake-captcha/blob/main/src/fakerecaptcha.js).
-You can define the function however you want. If you wish to close the verification window upon that action, just call 
-`closeVerifyWindow()`, which will cause the widget to refresh itself and close the window.
+1. Copy the contents of `fakecaptcha.html` anywhere in your code
+2. Done (much simpler than the original project)
+
+## Verification process
+Clicking at the "Verify" button triggers the `onTickDrawn();` function in the code
